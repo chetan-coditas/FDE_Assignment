@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dabba-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "clients/dabba/repo", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}
